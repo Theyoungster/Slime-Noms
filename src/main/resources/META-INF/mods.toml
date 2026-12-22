@@ -15,7 +15,7 @@ license="GNU Lesser General Public License 3.0"
 # A list of mods - how many allowed here is determined by the individual mod loader
 [[mods]] #mandatory
 # The modid of the mod
-modId="qsrehydrated" #mandatory
+modId="slimenoms" #mandatory
 # The version number of the mod
 version="0.0.1 MC1.20.1" #mandatory
 # A display name for the mod
