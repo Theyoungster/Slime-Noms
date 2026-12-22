@@ -8,8 +8,7 @@ import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 import net.mokai.quicksandrehydrated.client.EngulfClient;
-import net.mokai.quicksandrehydrated.entity.coverage.PlayerCoverage;
-import net.mokai.quicksandrehydrated.entity.playerStruggling;
+
 
 @OnlyIn(Dist.CLIENT)
 public class ClientPacketHandler {
@@ -26,19 +25,5 @@ public class ClientPacketHandler {
         EngulfClient.setEngulfedClient(engulfed, progress);
     }
 
-    public static void handleCoverageSync(PlayerCoverage coverage, int id) {
-        // this is the function that runs on a client when it receives a CoverageSync packet.
-
-        ClientLevel level = Minecraft.getInstance().level;
-
-        if (level != null) {
-            Entity entity = level.getEntity(id);
-
-            if (entity instanceof Player player) {
-                playerStruggling pS = (playerStruggling) player;
-                pS.replaceCoverage(coverage);
-            }
-        }
-    }
 
 }

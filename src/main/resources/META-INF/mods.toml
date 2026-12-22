@@ -19,7 +19,7 @@ modId="qsrehydrated" #mandatory
 # The version number of the mod
 version="0.0.1 MC1.20.1" #mandatory
 # A display name for the mod
-displayName="Quicksand Rehydrated" #mandatory
+displayName="Slime Noms" #mandatory
 # A URL to query for updates for this mod. See the JSON update specification https://docs.minecraftforge.net/en/latest/misc/updatechecker/
 #updateJSONURL="https://change.me.example.invalid/updates.json" #optional
 # A URL for the "homepage" for this mod, displayed in the mod UI
@@ -63,20 +63,7 @@ versionRange="${minecraft_version_range}"
 ordering="NONE"
 side="BOTH"
 
-[[dependencies.${mod_id}]]
-modId="curios"
-mandatory=false
-versionRange="${curios_version_range}"
-ordering="AFTER"
-side="BOTH"
 
-[[dependencies.${mod_id}]]
-modId="terrablender"
-mandatory=true
-# This version range declares a minimum of the current minecraft version up to but not including the next major version
-versionRange="${terrablender_version_range}"
-ordering="NONE"
-side="BOTH"
 
 # Features are specific properties of the game environment, that you may want to declare you require. This example declares
 # that your mod requires GL version 3.2 or higher. Other features will be added. They are side aware so declaring this won't

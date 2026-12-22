@@ -1,7 +1,10 @@
 package net.mokai.quicksandrehydrated.event;
 
+import net.minecraftforge.client.event.RegisterGuiOverlaysEvent;
+import net.minecraftforge.client.event.RegisterKeyMappingsEvent;
 import net.mokai.quicksandrehydrated.QuicksandRehydrated;
 import net.mokai.quicksandrehydrated.client.EngulfClient;
+import net.mokai.quicksandrehydrated.client.render.StruggleHudOverlay;
 import net.mokai.quicksandrehydrated.util.Keybinding;
 import net.mokai.quicksandrehydrated.networking.EngulfMessages;
 import net.mokai.quicksandrehydrated.networking.packet.EngulfSneakC2SPacket;
@@ -50,4 +53,20 @@ public class EngulfClientEvents {
         e.setPitch(e.getPitch() + EngulfClient.getPitchOffset());
         e.setRoll(e.getRoll() + EngulfClient.getRollOffset());
     }
-}
+
+    @Mod.EventBusSubscriber(modid = QuicksandRehydrated.MOD_ID, value = Dist.CLIENT, bus = Mod.EventBusSubscriber.Bus.MOD)
+    public static class ClientModBusEvents {
+
+        @SubscribeEvent
+        public static void registerGuiOverlays(RegisterGuiOverlaysEvent event) {
+            event.registerAboveAll("struggle", StruggleHudOverlay.HUD_STRUGGLE);
+        }
+
+        @SubscribeEvent
+        public static void onKeyRegister(RegisterKeyMappingsEvent event) {
+            event.register(Keybinding.STRUGGLE_KEY);
+        }
+
+    }
+
+    }

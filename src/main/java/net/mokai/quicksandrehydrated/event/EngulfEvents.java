@@ -81,7 +81,6 @@ public class EngulfEvents {
                 e.setCanceled(true);
                 return;
             }
-            System.out.println(slime.getSize() + "    " + slime.getBbWidth());
             int randomcheck = p.level().getRandom().nextInt(100);
             if (randomcheck <= 20) {
 
@@ -224,7 +223,6 @@ public class EngulfEvents {
         //System.out.println("rateStage: " + rateStage + "   base: " + base + "    finalDmg: "+finalDmg); //TODO: Find a better way to do this math.
         int t = n.getInt(K_DMG_TIMER) + 1;
         int intervalcheck = DMG_INTERVAL * (n.getBoolean(K_WEAKPRED)?2:1);
-        System.out.println("weak: " + n.getBoolean(K_WEAKPRED));
         if (t >= intervalcheck ) {
             t = 0;
             boolean magma = s instanceof MagmaCube;

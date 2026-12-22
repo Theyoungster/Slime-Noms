@@ -6,7 +6,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraftforge.client.gui.overlay.IGuiOverlay;
 import net.mokai.quicksandrehydrated.QuicksandRehydrated;
 import net.mokai.quicksandrehydrated.client.EngulfClient;
-import net.mokai.quicksandrehydrated.entity.entityQuicksandVar;
+
 import net.mokai.quicksandrehydrated.entity.playerStruggling;
 import net.mokai.quicksandrehydrated.event.EngulfEvents;
 
@@ -21,10 +21,10 @@ public class StruggleHudOverlay {
         Player p = Minecraft.getInstance().player;
         if (p == null) return;
 
-        boolean showQuicksandBar = p instanceof entityQuicksandVar es && es.getInQuicksand();
+
         boolean showEngulfBar = EngulfClient.isEngulfed();
 
-        if (showQuicksandBar || showEngulfBar) {
+        if (showEngulfBar) {
 
             int bar_x = (width / 2) - 91;
             int bar_y = height - 29;

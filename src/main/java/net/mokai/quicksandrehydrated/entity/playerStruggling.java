@@ -1,20 +1,13 @@
 package net.mokai.quicksandrehydrated.entity;
 
 import net.minecraft.world.phys.Vec3;
-import net.mokai.quicksandrehydrated.entity.coverage.CoverageEntry;
-import net.mokai.quicksandrehydrated.entity.coverage.PlayerCoverage;
+
 
 public interface playerStruggling {
 
     int struggleHold = 0;
     boolean holdingStruggle = false;
 
-    PlayerCoverage coveragePercent = null;
-
-    PlayerCoverage getCoverage();
-
-    void addCoverage(CoverageEntry entry);
-    void replaceCoverage(PlayerCoverage newCoverage);
 
     // TODO find a better place for this ... change CoverageSerializer to CoverageUtil file?
     void syncCoverage();
